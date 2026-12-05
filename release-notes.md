@@ -4,6 +4,7 @@
 
 ### Internal
 
+* 🔧 Publish coverage reports with Artifact Viewer. PR [#126](https://github.com/tiangolo/markdown-include-variants/pull/126) by [@tiangolo](https://github.com/tiangolo).
 * 🔒️ Generate GH actions workflow lockfile and bump Zizmor. PR [#122](https://github.com/tiangolo/markdown-include-variants/pull/122) by [@YuriiMotov](https://github.com/YuriiMotov).
 
 ## 0.0.11 (2026-11-18)
