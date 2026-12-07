@@ -204,16 +204,15 @@ class IncludeVariantsPreprocessor(Preprocessor):
             highlight_lines: list[tuple[int, int]] = []
             title: str | None = None
             for config_match in re.finditer(re_config, configs_str):
-                if config_match:
-                    name = config_match.group(1)
-                    value_str = config_match.group(2)
-                    if name == "ln":
-                        include_lines.extend(parse_lines_index(value_str))
-                    elif name == "hl":
-                        highlight_lines.extend(parse_lines_index(value_str))
-                    elif name == "title":
-                        assert value_str.startswith('"') and value_str.endswith('"')
-                        title = value_str[1:-1]
+                name = config_match.group(1)
+                value_str = config_match.group(2)
+                if name == "ln":
+                    include_lines.extend(parse_lines_index(value_str))
+                elif name == "hl":
+                    highlight_lines.extend(parse_lines_index(value_str))
+                elif name == "title":
+                    assert value_str.startswith('"') and value_str.endswith('"')
+                    title = value_str[1:-1]
             use_hl_lines: list[tuple[int, int]] = []
             if highlight_lines:
                 if include_lines:
