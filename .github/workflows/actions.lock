@@ -14,8 +14,6 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-python@v7.1.0'
         - 'astral-sh/setup-uv@v10.3.2'
-    '.github/workflows/issue-manager.yml':
-        - 'tiangolo/issue-manager@0.8.1'
     '.github/workflows/pre-commit.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-python@v7.1.0'
@@ -100,11 +98,6 @@ dependencies:
         commit: 'sha1-12a42514ef1e5b20269f8e2ccd1dff0861987746'
         owner_id: 1326112
         repo_id: 1483846098
-    'tiangolo/issue-manager@0.8.1':
-        ref: '0.8.1'
-        commit: 'sha1-dc846170c36eb62fb434b3d943b36399fe240fb5'
-        owner_id: 1326112
-        repo_id: 216394471
     'tiangolo/pr-push@0.0.4':
         ref: '0.0.4'
         commit: 'sha1-f336b3817f32ea9b8273a8c15f8ecb739ac38167'
