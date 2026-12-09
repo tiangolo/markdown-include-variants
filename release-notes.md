@@ -4,6 +4,7 @@
 
 ### Internal
 
+* ⬆️ Bump ty to 1.1.0. PR [#127](https://github.com/tiangolo/markdown-include-variants/pull/127) by [@YuriiMotov](https://github.com/YuriiMotov).
 * 🔧 Publish coverage reports with Artifact Viewer. PR [#126](https://github.com/tiangolo/markdown-include-variants/pull/126) by [@tiangolo](https://github.com/tiangolo).
 * 🔒️ Generate GH actions workflow lockfile and bump Zizmor. PR [#122](https://github.com/tiangolo/markdown-include-variants/pull/122) by [@YuriiMotov](https://github.com/YuriiMotov).
 
