@@ -4,6 +4,7 @@
 
 ### Internal
 
+* ⬆ Bump the github-actions group across 1 directory with 2 updates. PR [#123](https://github.com/tiangolo/markdown-include-variants/pull/123) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * 🔨 Delete `issue-manager` workflow. PR [#129](https://github.com/tiangolo/markdown-include-variants/pull/129) by [@YuriiMotov](https://github.com/YuriiMotov).
 * ⬆️ Bump ty to 1.1.0. PR [#127](https://github.com/tiangolo/markdown-include-variants/pull/127) by [@YuriiMotov](https://github.com/YuriiMotov).
 * 🔧 Publish coverage reports with Artifact Viewer. PR [#126](https://github.com/tiangolo/markdown-include-variants/pull/126) by [@tiangolo](https://github.com/tiangolo).
