@@ -4,6 +4,7 @@
 
 ### Internal
 
+* ⬆ Bump the python-packages group across 1 directory with 8 updates. PR [#128](https://github.com/tiangolo/markdown-include-variants/pull/128) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump markdown from 3.9 to 3.11.4. PR [#124](https://github.com/tiangolo/markdown-include-variants/pull/124) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump the github-actions group across 1 directory with 2 updates. PR [#123](https://github.com/tiangolo/markdown-include-variants/pull/123) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * 🔨 Delete `issue-manager` workflow. PR [#129](https://github.com/tiangolo/markdown-include-variants/pull/129) by [@YuriiMotov](https://github.com/YuriiMotov).
